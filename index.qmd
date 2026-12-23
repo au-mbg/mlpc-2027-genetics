@@ -2,4 +2,18 @@
 title: "Multiple-choice practice"
 ---
 
+[TE1 – The Genetic Revolution](quizzes/TE1.qmd)
+[TE2 – Single-gene inheritance](quizzes/TE2.qmd)
+[TE3 – Independent assortment of genes 1](quizzes/TE3.qmd)
+[TE4 – Independent assortment of genes 2](quizzes/TE4.qmd)
+[TE5 – Mapping Eukaryotic Chromosomes by Recombination 1](quizzes/TE5.qmd)
+[TE6 – Mapping Eukaryotic Chromosomes by Recombination 2](quizzes/TE6.qmd)
+[TE7 – Gene interaction](quizzes/TE7.qmd)
+[TE8 – Gene Interaction, Genomes & Genomics, Genetic Variation](quizzes/TE8.qmd)
+[TE9 – Population Genetics](quizzes/TE9.qmd)
+[TE10 – Quantitative Genetics](quizzes/TE10.qmd)
+[TE11 – Human genetics and genomics: Human Genetics in Development and Disease](quizzes/TE11.qmd)
+[TE12 – Human genetics and genomics: Single-gene inheritance in humans](quizzes/TE12.qmd)
+[TE13 – Evolution of genes and genomes 1](quizzes/TE13.qmd)
+[TE14 – Evolution of genes and genomes 2](quizzes/TE13.qmd)
 Practise the exam format and save the questions and explanations as a PDF.

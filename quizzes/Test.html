@@ -974,7 +974,7 @@ p'=\frac{p^2w_{AA}+pqw_{Aa}}{\bar w}=\frac{0.50}{0.925}=0.5405
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/au-mbg\.github\.io\/mlpc-2027-genetics\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

@@ -1,0 +1,137 @@
+---
+title: "TE1 – The Genetic Revolution"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="C"}
+### 1. DNA regulatory elements
+
+Regulatory elements are specific DNA sequences to which a
+_____ binds and acts as either an activator or repressor of the
+expression of the gene.
+
+::: {.mcq-options}
+- Chaperone protein
+- Activator protein
+- Regulatory protein
+- Repressor protein
+:::
+
+::: {.mcq-solution}
+Regulatory elements are specific DNA sequences to which a
+regulatory protein binds and acts as either an activator or repressor of the
+expression of the gene.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 2. Trios
+
+A trio is defined as:
+
+::: {.mcq-options}
+- A family group of a mother, a father, and their child.
+- The three types of opsins.
+- A combination of transmission genetics, molecular- developmental genetics, and population-evolutionary genetics.
+- A sequence of three nucleotides that form a unit of genetic code in DNA or RNA.
+:::
+
+::: {.mcq-solution}
+A trio is defined as a family group of a mother, a father, and their child.
+:::
+
+::::
+
+:::: {.mcq-question data-correct="D"}
+
+### 3. Model organisms
+
+Model organisms are a small group of organisms
+chosen for genetic research. Model organisms must
+meet all of the following requirements, EXCEPT____:
+
+::: {.mcq-options}
+- Having a small genome.
+- Being easy and cheap to maintain.
+- Having a short reproductive cycle.
+- Being rare and unique.
+:::
+
+::: {.mcq-solution}
+Model organisms are chosen because they share conserved biological features with other organisms, allowing findings to be generalised across species. Not because they are unique.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+
+### 4. Satoshis tigers.
+
+Satoshi is breeding tigers. He breeds an orange tiger with
+a white tiger. All of their offspring are orange. He then
+breeds their offspring and finds that there are
+approximately three orange tiger babies for every one
+white baby. Satoshi concludes that:
+
+::: {.mcq-options}
+- Orange color is a codominant trait in tigers.
+- Orange color is an incompletely dominant trait in tigers.
+- Orange color is a dominant trait in tigers.
+- Orange color is a recessive trait in tiger
+:::
+
+::: {.mcq-solution}
+The 3:1 phenotypic ratio in the F₂ generation indicates complete dominance, with orange being dominant over white.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+
+### 5. Selenes peas.
+
+Selene is breeding homozygous, rounded-seed pea
+plants with homozygous, wrinkled-seed pea plants.
+She notices that after the first generation, the
+wrinkled-seed trait disappears completely, but after
+breeding the second generation, it reappears in one
+out of three pea plants. Selene determines that the
+wrinkled seed in pea plants is a(n) _____ trait.
+
+::: {.mcq-options}
+- Codominant
+- Incompletely dominant
+- Recessive
+- Dominant
+:::
+
+::: {.mcq-solution}
+The wrinkled-seed trait is recessive because it is masked in heterozygous F₁ plants but reappears in homozygous recessive F₂ plants.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+
+### 6. Inheritance of mutations
+
+All of these is true EXCEPT:
+
+::: {.mcq-options}
+- Older fathers produce more new point mutations than young ones.
+- Older mothers produce more chromosomal aberrations than younger mothers.
+- Older fathers produce fewer point mutations than older mothers.
+- Older mothers do not pass on more new point mutations to their offspring than younger ones.
+:::
+
+::: {.mcq-solution}
+Older fathers generally contribute more de novo point mutations than older mothers because spermatogonial stem cells continue dividing throughout life, increasing the opportunity for DNA replication errors.
+:::
+::::
+
+:::::

@@ -1,0 +1,313 @@
+---
+title: "TE2 – Single-gene inheritance"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="B"}
+### 1. Allel composition
+
+An organism with two identical alleles is called a:
+
+::: {.mcq-options}
+- Heterozygote.
+- Homozygote.
+- Monohybrid.
+- Zygote.
+:::
+
+::: {.mcq-solution}
+A Homozygote has two identicale alleles.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 2. Cell division
+
+The process by which somatic cells divide to increase their
+number is called:
+
+::: {.mcq-options}
+- Heterozygous.
+- Mitosis.
+- Meiosis.
+- Homozygous
+:::
+
+::: {.mcq-solution}
+Regulatory elements are specific DNA sequences to which a
+regulatory protein binds and acts as either an activator or repressor of the
+expression of the gene.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 3. Cell division
+
+An allele with a mutation that renders it completely
+nonfunctional (i.e., it cannot produce a functional
+protein) is called a _____ allele
+
+::: {.mcq-options}
+- Leaky
+- Mutant
+- Null
+- Wild-type
+:::
+
+::: {.mcq-solution}
+A null allele cannot produce a functional protein
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 4. Maleness genes
+
+Which gene results in human maleness, and where is it
+located?
+
+::: {.mcq-options}
+- The SRY gene, located the pseudoautosomal region 1 of the Y chromosome
+- A combination of multiple X-linked genes, found in the pseudoautosomal region of the X chromosome
+- The Y chromosome, found in the pseudoautosomal region of the Y chromosome
+- The SRY gene, located in the differential region of the Y chromosome
+:::
+
+::: {.mcq-solution}
+The gene that results in human maleness is the SRY gene located in the differential region on the Y chromosone
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 5. Hemophilia
+
+A disease that was made famous with its effects on
+the royal family was hemophilia. Although it was
+passed on through all family members, the effects
+were seen only in male members. What type of trait
+is hemophilia?
+
+::: {.mcq-options}
+- Y-linked dominant
+- X-linked dominant
+- Y-linked recessive
+- X-linked recessive
+:::
+
+::: {.mcq-solution}
+Males have only one X chromosome, so a single recessive disease-causing allele is sufficient to cause haemophilia. Females with one affected allele are typically unaffected carriers who can pass it on to their offspring.
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 6. Mendels experiments
+
+During Mendel's experiments, the alleles that were
+visible in heterozygotes (i.e., that resulted in an
+observable phenotype, such as yellow seeds)
+were:
+
+::: {.mcq-options}
+- Recessive.
+- Monohybrid.
+- Heterozygous.
+- Dominant.
+:::
+
+::: {.mcq-solution}
+Dominant genes are visible in heterozygotes
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 7. Mendels experiments
+
+Meiosis has _____ nuclear division(s) that results in
+four daughter cells with _____ the number of
+chromosomes of the progenitor cell (meiocyte).
+
+::: {.mcq-options}
+- Two; twice
+- One; equal
+- Two; half
+- One; twice
+:::
+
+::: {.mcq-solution}
+Meiosis has two nuclear division(s) that results in
+four daughter cells with half the number of
+chromosomes of the progenitor cell (meiocyte).
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 8. E/? x e/e cross
+
+An individual with a dominant phenotype (E/?)
+crossed with a recessive tester strain (e/e)
+resulted in a 1:1 ratio of E/e to e/e progeny. What
+is the genotype of the E/? individual
+
+::: {.mcq-options}
+- To determine the genotype, we would need additional experimental analysis.
+- The genotype of the parent is E/e.
+- The genotype of the parent is E/E.
+- The genotype cannot be determined by the test
+:::
+
+::: {.mcq-solution}
+E/e x e/e would result in 1/2 E/e and 1/2 e/e. Had the individual been E/E all the progenies would be E/e.
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 9. Homogametic and heterogametic sexes
+What is the primary difference between the homogametic sex and the heterogametic sex
+
+::: {.mcq-options}
+- Homeogamtic sexes have only autosomal chromosomes, while heterogametic sexes have autosomal and sex chromosomes.
+- The homogametic sex does not undergo meiosis to produce gametes, while the heterogametic sex does undergo meiosis to produce gametes.
+- The homogametic sex has a nonidentical pair of sex chromosomes, and the heterogametic sex has only one type of gamete.
+- The homogametic sex has only one type of gamete, while the heterogametic sex has a nonidentical pair of sex chromosomes
+:::
+
+::: {.mcq-solution}
+The homogametic sex produces gametes carrying the same type of sex chromosome (e.g. X), whereas the heterogametic sex produces gametes carrying different types of sex chromosomes (e.g. X or Y).
+:::
+::::
+
+
+:::: {.mcq-question data-correct="A"}
+### 10. Cells with two chromosomes
+Cells that have two of each type of chromosome are known as
+
+::: {.mcq-options}
+- Diploid.
+- Polyploid.
+- Haploid.
+- Tetraploid
+:::
+
+::: {.mcq-solution}
+Cells that have two of each type of chromosome are known as diploid.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 11. Short winged fruit flies
+You want to determine whether short wings in fruit
+flies are the result of a dominant or recessive
+mutation. You cross a short-winged fly stock with a
+long-winged fly stock (which is considered to be
+wild type or +/+). The progeny have a 1:1 ratio of
+short to long wings. You then allow the F1 short-
+winged flies to mate. The F2 progeny have a
+phenotypic ratio of 3:1 short to long wings. Short
+wings are likely the result of:
+
+::: {.mcq-options}
+- Either a dominant or a recessive mutation; additional crosses are necessary.
+- A dominant mutation.
+- No mutations at all; this phenotype is likely the result of environmental factors.
+- A recessive mutation
+:::
+
+::: {.mcq-solution}
+Short wings result from a dominant mutation because the heterozygous F₁ flies have short wings. Crossing these heterozygotes produces the expected 3:1 phenotypic ratio in the F₂ generation.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 12. Mouse study
+You are studying a gene in mouse cells being
+grown in a laboratory. For the mouse cells to
+function correctly, any given cell must have six
+units of functional protein encoded by your gene
+of interest. In heterozygous mouse cells carrying
+one null allele and one wild-type allele of this
+gene, only four protein units are produced. This
+gene is thus:
+
+::: {.mcq-options}
+- Haploinsufficient.
+- Haplosufficient.
+- An ascus.
+- A meiocyte
+:::
+
+::: {.mcq-solution}
+The gene is haploinsufficient because one functional allele produces only four protein units, which is insufficient to meet the required six units for normal cellular function.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 13. Yellow blue sea stars
+A genetic engineer deletes a few nucleotides from
+the genome of the blue sea star, causing its color
+to change to yellow. What has happened to the
+sea star's DNA?
+
+::: {.mcq-options}
+- It has learned to camouflage itself.
+- Nothing has changed.
+- It has been mutated.
+- A new species has been created
+:::
+
+::: {.mcq-solution}
+A mutation that interups the production of the blue pigment has been introduced.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 14. Pure bread short winged flies
+You have a stock of short-winged flies, but you are
+unsure whether this is a pure line. You know from
+previous work that short wing (S) is dominant to
+long wing (s). You also know that your long-winged
+flies are homozygous. What phenotypic ratio of
+progeny from a cross of short-winged flies with
+long-winged flies would you expect if your short-
+winged fly stock is heterozygous
+
+::: {.mcq-options}
+- all short wings
+- 3:1 short to long wings
+- 1:1 short to long wings
+- 3:1 long to short wings
+:::
+
+::: {.mcq-solution}
+Crossing a heterozygous short-winged fly ($Ss$) with a homozygous long-winged fly ($ss$) produces 50% $Ss$ (short-winged) and 50% $ss$ (long-winged) offspring, resulting in a 1:1 phenotypic ratio.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 15. Genotypic ratios in monohybrid crosses
+Plants from two pure lines, one with purple flowers
+(P/P) and the other with white flowers (p/p), are
+crossed. The resulting F1 generation has only
+purple flowers. When these F1 plants are selfed,
+what is the ratio of flower color genotypes in the
+progeny?
+
+::: {.mcq-options}
+- 1:1
+- 1:2:1
+- 3:1
+- 2:1
+:::
+
+::: {.mcq-solution}
+Self-fertilisation of heterozygous F₁ plants ($Pp$) produces a genotypic ratio of 1 PP : 2 Pp : 1 pp and a phenotypic ratio of 3 purple : 1 white.
+:::
+::::
+
+:::::

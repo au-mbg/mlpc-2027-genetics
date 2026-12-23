@@ -1,0 +1,483 @@
+<script src="html2pdf.bundle.min.js"></script>
+<script>
+(() => {
+  function init() {
+    document.querySelectorAll(".mcq-quiz").forEach((quiz, quizIndex) => {
+      const blocks = [...quiz.querySelectorAll(".mcq-question")];
+      if (!blocks.length) return;
+
+      const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+      const configs = blocks.map((block, i) => {
+        const options = block.querySelector(".mcq-options > ul, .mcq-options > ol");
+        const solution = block.querySelector(".mcq-solution");
+        const feedbackBlock = block.querySelector(".mcq-answer-feedback");
+
+        const answerFeedback = feedbackBlock
+          ? [...feedbackBlock.querySelectorAll("li")].map(li => li.textContent.trim())
+          : [];
+
+        if (feedbackBlock) {
+          feedbackBlock.style.display = "none";
+        }
+
+        const items = options
+          ? [...options.children].filter(x => x.tagName === "LI")
+          : [];
+
+        const correct = letters.indexOf(
+          (block.dataset.correct || "").trim().toUpperCase()
+        );
+
+        if (!solution || items.length < 2 || correct < 0 || correct >= items.length) {
+          throw new Error("Invalid quiz question " + (i + 1));
+        }
+
+        if (feedbackBlock && answerFeedback.length !== items.length) {
+          console.warn(
+            "Question " + (i + 1) +
+            ": The number of feedback entries must match the number of answer options."
+          );
+        }
+
+        return {block, options, solution, items, correct, answerFeedback};
+      });
+
+      const el = (tag, cls, content) => {
+        const node = document.createElement(tag);
+
+        if (cls) node.className = cls;
+        if (content !== undefined) node.textContent = content;
+
+        return node;
+      };
+
+      const button = (label, cls, action) => {
+        const b = el("button", "mcq-button " + cls, label);
+        b.type = "button";
+        b.addEventListener("click", action);
+        return b;
+      };
+
+      const status = el("p", "mcq-status");
+      status.setAttribute("role", "status");
+
+      const toolbar = el("div", "mcq-toolbar");
+      toolbar.append(status);
+      quiz.prepend(toolbar);
+
+      const controls = el("div", "mcq-actions");
+      quiz.append(controls);
+
+      const questions = configs.map(
+        ({block, options, solution, items, correct, answerFeedback}, i) => {
+
+
+
+      const storageKey = "mcq-v1:" +
+        window.location.pathname + ":" +
+        quizIndex + ":" + (block.id || i);
+      let savedState = {};
+      
+      try {
+        savedState = JSON.parse(
+          localStorage.getItem(storageKey) || "{}"
+        ) || {};
+      } catch (error) {
+        console.warn("Could not load saved quiz progress.", error);
+      }
+      
+      const savedChoice = Number.isInteger(savedState.choice) &&
+      savedState.choice >= 0 &&
+      savedState.choice < items.length
+        ? savedState.choice
+        : null;
+      
+      const state = {
+        choice: savedChoice,
+        checked: savedChoice !== null && savedState.checked === true,
+        notes: typeof savedState.notes === "string"
+          ? savedState.notes
+          : ""
+      };
+      
+      function saveState() {
+        try {
+          localStorage.setItem(
+            storageKey,
+            JSON.stringify(state)
+          );
+        } catch (error) {
+          console.warn("Could not save quiz progress.", error);
+        }
+      }
+
+        options.classList.add("mcq-answer-list");
+        options.setAttribute("role", "radiogroup");
+        options.setAttribute("aria-label", "Answers for question " + (i + 1));
+
+        const rows = items.map((item, j) => {
+          const label = el("label", "mcq-option");
+          const input = el("input");
+
+          input.type = "radio";
+          input.name = "mcq-" + quizIndex + "-" + i;
+          input.value = String(j);
+
+          const content = el("span", "mcq-option-text");
+
+          while (item.firstChild) {
+            content.append(item.firstChild);
+          }
+
+          const mark = el("span", "mcq-marker");
+
+          label.append(
+            input,
+            el("span", "mcq-letter", letters[j] + "."),
+            content,
+            mark
+          );
+
+          item.append(label);
+          item.classList.toggle("mcq-key", j === correct);
+
+          input.addEventListener("change", () => {
+            state.choice = j;
+            state.checked = false;
+
+            refresh();
+            update();
+          });
+
+          return {item, input, mark};
+        });
+
+        const solutionTitle = el(
+          "p",
+          "mcq-solution-title",
+          "Correct answer: " + letters[correct] + " — Explanation"
+        );
+
+        solution.prepend(solutionTitle);
+
+        const feedback = el("p", "mcq-feedback");
+        feedback.setAttribute("aria-live", "polite");
+        solution.before(feedback);
+
+        const check = button("Check answer", "mcq-check", () => {
+
+          if (state.checked && state.choice !== correct) {
+            state.choice = null;
+            state.checked = false;
+          } else if (state.choice !== null) {
+            state.checked = true;
+          }
+
+          refresh();
+          update();
+        });
+
+        block.append(check);
+        const notesContainer = el("div", "mcq-notes");
+
+        const notesLabel = el(
+          "label",
+          "mcq-notes-label",
+          "My notes (optional)"
+        );
+
+        const notesInput = el("textarea", "mcq-notes-input");
+
+        notesInput.id = "mcq-notes-" + quizIndex + "-" + i;
+        notesLabel.htmlFor = notesInput.id;
+
+        notesInput.placeholder = "Add your own notes here...";
+        notesInput.rows = 3;
+        notesInput.value = state.notes;
+
+        // Text version for PDF export.
+        const printedNotes = el("div", "mcq-note-print");
+
+        const printedNotesTitle = el(
+          "p",
+          "mcq-notes-label",
+          "My notes"
+        );
+
+        const printedNotesText = el(
+          "p",
+          "mcq-note-text",
+          state.notes
+        );
+
+        printedNotes.append(
+          printedNotesTitle,
+          printedNotesText
+        );
+
+        printedNotes.hidden = !state.notes.trim();
+
+        // Automatically save whenever the student types.
+        notesInput.addEventListener("input", () => {
+          state.notes = notesInput.value;
+
+          printedNotesText.textContent = state.notes;
+          printedNotes.hidden = !state.notes.trim();
+
+          saveState();
+        });
+
+        notesContainer.append(notesLabel, notesInput);
+
+        block.append(notesContainer, printedNotes);
+
+        function refresh() {
+          saveState();
+          const success = state.choice === correct;
+          feedback.classList.toggle("mcq-wrong", state.checked && !success);
+          const solved = state.checked && success;
+
+          // Only lock the question when answered correctly.
+          check.disabled = state.choice === null || solved;
+
+          // Change the button after an incorrect answer.
+          check.textContent = solved
+            ? "Correct"
+            : state.checked
+              ? "Try again"
+              : "Check answer";
+
+          // Show feedback after submission.
+          feedback.hidden = !state.checked;
+
+          // Show the solution only when the answer is correct.
+          solution.hidden = !solved;
+
+          // Only highlight the correct answer once it has been found.
+          block.classList.toggle("mcq-reviewed", solved);
+          block.classList.toggle("mcq-correct", solved);
+
+          // Set the feedback colour.
+          feedback.classList.toggle(
+            "mcq-wrong",
+            state.checked && !success
+          );
+
+          // Display the relevant feedback.
+          if (!state.checked) {
+            feedback.textContent = "";
+          } else if (success) {
+            feedback.textContent = "Correct!";
+          } else {
+            feedback.textContent = "Incorrect. Please try again.";
+          }
+
+          rows.forEach(({item, input, mark}, j) => {
+
+            input.checked = state.choice === j;
+
+            // Incorrect answers do not lock the radio buttons.
+            input.disabled = solved;
+
+            item.classList.toggle(
+              "mcq-selected",
+              state.choice === j
+            );
+
+            // Never reveal the correct answer after a wrong attempt.
+            if (solved && j === correct) {
+              mark.textContent = "Correct answer";
+            } else if (
+              state.checked &&
+              !success &&
+              j === state.choice
+            ) {
+              mark.textContent = "Your answer";
+            } else {
+              mark.textContent = "";
+            }
+          });
+        }
+
+        refresh();
+
+        return {state, correct, refresh};
+      });
+
+      function update() {
+        const count = questions.filter(
+          q => q.state.checked
+        ).length;
+
+        const score = questions.filter(
+          q => q.state.checked && q.state.choice === q.correct
+        ).length;
+
+        status.textContent =
+          count + " of " + questions.length +
+          " checked · " + score + " correct";
+
+        submit.disabled =
+          !questions.every(q => q.state.choice !== null) ||
+          count === questions.length;
+      }
+
+      const submit = button("Check all answers", "", () => {
+        questions.forEach(q => {
+          if (q.state.choice !== null) {
+            q.state.checked = true;
+            q.refresh();
+          }
+        });
+
+        update();
+      });
+
+      const retry = button("Start again", "mcq-secondary", () => {
+        questions.forEach(q => {
+          q.state.choice = null;
+          q.state.checked = false;
+          q.refresh();
+        });
+
+        update();
+      });
+
+      const downloadPDF = async (mode) => {
+        
+        if (typeof window.html2pdf !== "function") {
+          alert("The PDF library could not be loaded.");
+          return;
+        }
+        const includeSolutions = mode === "solutions";
+
+        const pdfContent = el("div", "mcq-pdf-export");
+
+        const title = document.querySelector("h1.title")?.textContent
+            || document.title;
+
+        pdfContent.append(
+            el("h1", "mcq-pdf-title", title)
+        );
+
+        const quizCopy = quiz.cloneNode(true);
+
+        // Remove interactive elements.
+        quizCopy.querySelectorAll(
+            ".mcq-toolbar, .mcq-actions, .mcq-check, " +
+            ".mcq-feedback, .mcq-notes, .mcq-answer-feedback, " +
+            ".mcq-marker, input, button"
+        ).forEach(node => node.remove());
+
+        // Show or remove solutions.
+        quizCopy.querySelectorAll(".mcq-solution").forEach(solution => {
+            if (includeSolutions) {
+                solution.hidden = false;
+            } else {
+                solution.remove();
+            }
+        });
+
+        // Mark correct answers.
+        quizCopy.querySelectorAll(".mcq-key").forEach(answer => {
+            if (includeSolutions) {
+                const label = el(
+                    "span",
+                    "mcq-pdf-correct",
+                    " (Correct answer)"
+                );
+
+                answer.querySelector(".mcq-option-text")?.append(label);
+            }
+        });
+
+        // Include personal notes in the solutions PDF.
+        quizCopy.querySelectorAll(".mcq-note-print").forEach(note => {
+            if (includeSolutions && !note.hidden) {
+                note.style.display = "block";
+            } else {
+                note.remove();
+            }
+        });
+
+        // Remove selection and review styling.
+        quizCopy.querySelectorAll(".mcq-selected").forEach(node => {
+            node.classList.remove("mcq-selected");
+        });
+
+        quizCopy.querySelectorAll(".mcq-reviewed, .mcq-correct").forEach(node => {
+            node.classList.remove("mcq-reviewed", "mcq-correct");
+        });
+
+        pdfContent.append(quizCopy);
+
+        const filename =
+            title.replace(/[^a-zA-Z0-9_-]+/g, "_") +
+            (includeSolutions ? "_solutions.pdf" : "_questions.pdf");
+
+        const options = {
+            margin: 12,
+            filename: filename,
+            image: {
+                type: "jpeg",
+                quality: 0.98
+            },
+            html2canvas: {
+                scale: 2,
+                useCORS: true,
+                backgroundColor: "#ffffff"
+            },
+            jsPDF: {
+                unit: "mm",
+                format: "a4",
+                orientation: "portrait"
+            },
+            pagebreak: {
+                mode: ["css", "legacy"],
+                avoid: [".mcq-question"]
+            }
+        };
+
+        try {
+            await window.html2pdf()
+                .set(options)
+                .from(pdfContent)
+                .save();
+        } catch (error) {
+            console.error("PDF generation failed:", error);
+            alert("The PDF could not be generated. Try the print option instead.");
+        }
+    };
+
+      controls.append(
+        submit,
+        retry,
+        button(
+            "Download questions as PDF",
+            "mcq-secondary",
+            () => downloadPDF("questions")
+        ),
+        button(
+            "Download questions + solutions as PDF",
+            "mcq-secondary",
+            () => downloadPDF("solutions")
+        )
+    );
+
+          quiz.classList.add("mcq-ready");
+          update();
+        });
+      }
+
+  window.addEventListener("afterprint", () => {
+    delete document.documentElement.dataset.mcqPrint;
+  });
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>

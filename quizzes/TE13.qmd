@@ -1,0 +1,56 @@
+---
+title: "TE13 – Evolution of genes and genomes 1"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="E"}
+### 1.  Principles of natural selection
+Darwin’s theory of evolution (via natural selection)
+requires that
+
+::: {.mcq-options}
+- Variation exists among individuals in a population.
+- Organisms demonstrate similar phenotypes as their parents.
+- Survival will vary among individuals in a population.
+- Reproductive success will vary among individuals in a population.
+- All of the above
+:::
+
+::: {.mcq-solution}
+Natural selection requires heritable variation among individuals and differences in reproductive success associated with this variation.
+:::
+::::
+
+:::: {.mcq-question data-correct="E"}
+### 2. Repeatability of evolution
+A high school student is trying to find evidence that
+evolution can “repeat itself,” as she is writing a report
+on this topic. What examples could she cite to support
+her thesis that evolution can be repeated?
+
+::: {.mcq-options}
+- The HbS allele has appeared independently in different
+regions of the world (including Africa and India).
+- Different lines of bacteriophages can evolve heat
+resistance.
+- Different populations of E. coli can acquire antibiotic
+resistance through different adaptive walks.
+- Albinism in different populations of cave fish (and in
+different species) can result from mutations in the same
+gene or locus.
+- All of these
+:::
+
+::: {.mcq-solution}
+Evolution can be repeatable because similar selective pressures can independently lead to similar adaptations in different populations, either through the same or different genetic changes.
+:::
+::::
+
+:::::

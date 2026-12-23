@@ -1,0 +1,98 @@
+---
+title: "TE8 – Gene Interaction, Genomes & Genomics, Genetic Variation"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="C"}
+### 1. Shotgun sequencing
+
+Using whole-genome shotgun sequencing, a
+graduate student has determined the sequences of
+several small DNA fragments derived from the bat
+genome. The student has “overlapped” some of the
+DNA fragments by identifying homologous
+sequences, thereby creating
+
+::: {.mcq-options}
+- Expressed sequence tags (ESTs).
+- Exomes.
+- Contigs.
+- Open reading frames (ORFs).
+- Synonymous codons
+:::
+
+::: {.mcq-solution}
+Contigs are continuous DNA sequences assembled by identifying and merging overlapping DNA fragments during genome assembly.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 2. NGS
+
+Next-generation whole-genome shotgun (WGS)
+sequencing differs from traditional sequencing in
+that next-generation WGS does not require
+
+::: {.mcq-options}
+- Overlapping sequence reads that form contigs.
+- Multiple copies of the same genome or DNA sequence.
+- Prior construction of genomic libraries in microbial hosts.
+- Methods for spanning gaps, as sequence gaps are not encountered with this method.
+- None of these
+:::
+
+::: {.mcq-solution}
+Unlike traditional clone-based sequencing, next-generation sequencing allows DNA fragments to be sequenced directly without cloning them into microbial hosts.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 3. Functional genomics
+A graduate student has just joined a laboratory, and
+his project will be to determine how certain human
+proteins interact with one another, specific DNA
+sequences, and certain RNAs. This student’s
+project would be characterized as a(n)
+___________ project.
+
+::: {.mcq-options}
+- Transcriptome
+- Proteome
+- Interactome
+- Genome
+- Both A and D
+:::
+
+::: {.mcq-solution}
+The interactome describes the network of molecular interactions within a biological system, including protein-protein, protein-DNA and protein-RNA interactions.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 4. Haplotype inheritance
+A haplotype in a given chromosomal region will be
+passed on intact to progeny unless:
+
+::: {.mcq-options}
+- Crossing over occurs.
+- Aneuploidy occurs.
+- Independent assortment occurs.
+- X chromosome inactivation occurs.
+- None of the above
+:::
+
+::: {.mcq-solution}
+A haplotype is a combination of alleles on the same chromosome that tend to be inherited together. Crossing over within the chromosomal region can disrupt this combination and produce new haplotypes.
+:::
+
+::::
+
+:::::

@@ -1,0 +1,193 @@
+---
+title: "TE4 – Independent assortment of genes 2."
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="D"}
+### 1. Genetic terminology
+_____ are regions of the genome that have hereditary traits with
+continuous variation.
+
+::: {.mcq-options}
+- Alleles
+- Genes
+- Chromosomes
+- Quantitative trait loc
+:::
+
+::: {.mcq-solution}
+Quantitative trait loci are regions of the genome that have hereditary traits with
+continuous variation
+:::
+::::
+
+
+:::: {.mcq-question data-correct="A"}
+### 2. Cytoplasmic inheritance
+Most _____ inherited from the female because the _____
+contributes the bulk of the cytoplasm, whereas the _____
+contributes essentially none.
+
+
+::: {.mcq-options}
+- Organelles are; egg; sperm
+- Organelles are; sperm; egg
+- Nuclear DNA is; sperm; egg
+- Nuclear DNA is; egg; sperm
+:::
+
+::: {.mcq-solution}
+Most organelles are maternally inherited because the egg contributes nearly all the cytoplasm to the zygote, whereas the sperm contributes very little.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="A"}
+### 3. Quantiative traits
+In some traits, such as _____, phenotypes do not fall
+into distinct categories but are often heavily
+influenced by multiple genes collectively called ____.
+
+
+::: {.mcq-options}
+- Height; polygenes
+- Flower color; polygenes
+- Pea texture; independent assortment
+- Fur pattern; independent assortmen
+:::
+
+::: {.mcq-solution}
+Height exhibits continuous variation because it is influenced by multiple genes, collectively called polygenes.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="A"}
+### 4. Concepts in quantitative genetics
+Continuous is more or less synonymous with _____;
+character or property is more or less synonymous with
+_____; and gene is more or less synonymous with place
+on the chromosome.
+
+
+::: {.mcq-options}
+- Quantitative; trait locus
+- Trait locus; quantitative
+- Polygenes; trait locus
+- Polygenes; quantitativ
+:::
+
+::: {.mcq-solution}
+Continuous variation is characteristic of quantitative traits, a trait describes a character or property, and a locus specifies a position on a chromosome.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 5. Sunflower height
+In a certain species of sunflower, height is determined
+by 3 genes. In this particular species, the dominant
+allele contributes 3 doses of height. The recessive
+allele contributes 1 dose. An organism inherits 1
+dominant allele and 1 recessive allele for each gene.
+How many doses of height does this organism
+receive?
+
+
+::: {.mcq-options}
+- 12 doses
+- 9 doses
+- 4 doses
+- 3 doses
+:::
+
+::: {.mcq-solution}
+The sunflower has the genotype AaBbCc where every dominant trait contributes with 3 doses and the recessive contributes with 1. As there are 3 dominant alleles and 3 recessive traits the sunflower has 3x3 + 3x1 = 12 doses of height
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 6. Inheritance of MERF
+Susan has MERRF (myoclonic epilepsy with ragged
+red fibers), a mitochondrial disease. She gives birth to
+two boys and a girl. Which of these choices is
+completely true?
+
+
+::: {.mcq-options}
+- Only the daughter will inherit MERRF.
+- Susan inherited MERRF from her mother and will pass it down to both her male and female children.
+- Susan's grandchildren will all inherit MERRF.
+- None of Susan's children will inherit MERRF
+:::
+
+::: {.mcq-solution}
+Mitochondria are inherited from the mother, therefor susan will pass it down to both male and female children.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 7. Cytoplasmic segregation
+Which statement is FALSE regarding the cytoplasmic
+segregation process?
+
+
+::: {.mcq-options}
+- Alleles on organelle chromosomes in asexual cells cannot show cytoplasmic segregation.
+- Cytoplasmic segregation is not a mitotic process.
+- In chloroplasts, it is a common mechanism for producing variegated plants.
+- In cytohets, a type of cytoplasmic segregation can be detected
+:::
+
+::: {.mcq-solution}
+Cytoplasmic segregation can occur in asexual cells because organelles and their genomes are distributed among daughter cells during cell division. This can lead to changes in the proportions of different organelle alleles.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 8. Inheritance of poky
+In the fungus Neurospora, a mutant has a slow-
+growth phenotype, called poky. If you cross the poky
+female with a wild-type male, all progeny are poky,
+but if you cross the wild-type female with the poky
+male, all progeny are wild type. Diagnose the
+inheritance pattern in these crosses
+
+
+::: {.mcq-options}
+- It is an autosomal dominant inheritance.
+- It is an organelle inheritance.
+- It is a sex-linked inheritance.
+- It is an autosomal recessive inheritance
+:::
+
+::: {.mcq-solution}
+The phenotype of the offspring follows that of the maternal parent in both reciprocal crosses because the poky mutation is located in mitochondrial DNA, which is maternally inherited.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 9. Inheritance of leaf colour
+Wei crosses a variegated (female) four-o'clock with a
+green (male) pollen. What type(s) of plants will result
+from this cross?
+
+
+::: {.mcq-options}
+- Green and white
+- White and variegated
+- Variegated, green, and white
+- Green and variegated
+:::
+
+::: {.mcq-solution}
+Chloroplasts are maternally inherited in four-o'clock plants. Eggs from a variegated plant may contain normal chloroplasts, defective chloroplasts, or a mixture of both, resulting in green, white, or variegated offspring
+:::
+::::
+
+
+:::::

@@ -1,0 +1,139 @@
+---
+title: "TE6 – Mapping Eukaryotic Chromosomes by Recombination 2"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="D"}
+### 1. Genetic markers
+
+Which of the following are examples of molecular markers used to generate linkage maps
+
+::: {.mcq-options}
+- Single nucleotide polymorphisms (SNPs) and epigenetically-modified DNA
+- Microsatellites and epigenetically-modified DNA
+- Microsatellites and chemically-modified DNA
+- Single nucleotide polymorphisms (SNPs) and microsatellite
+:::
+
+::: {.mcq-solution}
+SNPs and microsatellites are examples of molecular markers used in linkage
+mapping. Other types of molecular markers include short insertions and
+deletions.
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 2. Applications of genetic maps
+
+Obtaining a map of gene positions on the chromosomes is an
+endeavor that has occupied thousands of geneticists for the
+past 100 years. All of these are ways that gene maps are used,
+EXCEPT:
+
+::: {.mcq-options}
+- Allowing geneticists to isolate genes and discover their structure and function.
+- Deducing evolutionary genetic mechanisms.
+- Building genotypes for experimental purposes or for commercial applications.
+- Understanding why nucleotides undergo mutations.
+:::
+
+::: {.mcq-solution}
+Mutations occur spontaneously and randomly. Thus, maps of gene
+positions on the chromosomes do not help researchers understand
+why nucleotides undergo mutation
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 3. Gene order 
+A linkage group contains loci A, B, and C. We calculate the
+Likelihood for each possible order and observe the following
+values: lnL(ABC) = -128.4, lnL(ACB) = -142.7, and lnL(CAB)
+= -120.1. What is the most likely order for these loci
+
+::: {.mcq-options}
+- ACB
+- CAB
+- You cannot calculate the order of the loci given the Likelihood values.
+- ABC
+:::
+
+::: {.mcq-solution}
+The most likely gene order is CAB because it has the highest log-likelihood value (-120.1). Although all values are negative, the highest (least negative) value represents the best fit to the observed data.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 4. Molecular markers 
+Which of the following statements about molecular
+marker loci used in genetic linkage mapping is
+CORRECT?
+
+::: {.mcq-options}
+- They directly identify a gene of interest.
+- They are regions of DNA that do not vary between individuals.
+- They typically consist of DNA that does not affect the viability of the organism.
+- They often separate from a gene of interest during recombination
+:::
+
+::: {.mcq-solution}
+Most molecular markers are neutral. They do not affect the
+viability of an organism, which makes them powerful tools for
+making comprehensive, genome-wide linkage map
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 5. Linkage
+Select the statement that is CORRECT.
+
+::: {.mcq-options}
+- Linkage maps do NOT provide an accurate accounting of the order of loci along a chromosome.
+- There is a strict linear relationship between cM and kb.
+- An F2 population can provide more information than a backcross population for fine-mapping studies.
+- A study population of 100 progeny or more is sufficient to detect crossovers between genes 0.1 cM apart.
+:::
+
+::: {.mcq-solution}
+In an F2 population, both parents will contribute recombinant
+gametes, so you get twice as much information from the
+progeny as you would from a backcross
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 6. Linkage
+Imagine you are a researcher attempting to identify
+the mutation responsible for an interesting phenotype
+in a hypothetical animal. You have obtained an F2
+population from a sufficiently large cross of wildtype
+and mutant stocks and can access the DNA and
+genome sequence of your area of interest in any
+animal involved in your experiment. What else do you
+require to perform a combined linkage and physical
+map analysis to find the gene responsible and identify
+the causal mutation?
+
+::: {.mcq-options}
+- A sufficiently large backcross population
+- A linkage map generated using polymorphisms that alter the visible phenotype
+- A list of densely packed molecular marker loci and associated linkage map in the area of interest
+- A physical map of the region of intere
+:::
+
+::: {.mcq-solution}
+The DNA from the mutant and wildtype progeny can be extracted and used to assay the molecular marker loci to locate the
+region of the chromosome that contains the mutant allele. Used in conjunction with the complete genome sequences of the
+parents, it is possible to identify the causal gene and mutation of the mutant phenotype
+:::
+::::
+
+:::::

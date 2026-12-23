@@ -1,0 +1,48 @@
+project:
+  resources:
+    - quizzes/html2pdf.bundle.min.js
+  type: website
+  output-dir: _site
+
+website:
+  title: "Genetics"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+      - text: Practice quizzes
+        menu:
+          - href: quizzes/TE1.qmd
+            text: TE1
+          - href: quizzes/TE2.qmd
+            text: TE2
+          - href: quizzes/TE3.qmd
+            text: TE3
+          - href: quizzes/TE4.qmd
+            text: TE4
+          - href: quizzes/TE5.qmd
+            text: TE5
+          - href: quizzes/TE6.qmd
+            text: TE6
+          - href: quizzes/TE7.qmd
+            text: TE7
+          - href: quizzes/TE8.qmd
+            text: TE8
+          - href: quizzes/TE9.qmd
+            text: TE9
+          - href: quizzes/TE10.qmd
+            text: TE10
+          - href: quizzes/TE11.qmd
+            text: TE11
+          - href: quizzes/TE12.qmd
+            text: TE12
+          - href: quizzes/TE13.qmd
+            text: TE13
+          - href: quizzes/TE14.qmd
+            text: TE14
+
+format:
+  html:
+    theme: cosmo
+    toc: false

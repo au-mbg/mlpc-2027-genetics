@@ -1,0 +1,108 @@
+---
+title: "TE5 – Mapping Eukaryotic Chromosomes by Recombination 1"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="D"}
+### 1. Linked genes
+
+What does it mean when two genes are linked
+
+::: {.mcq-options}
+- The two genes are on different sex chromosomes.
+- The two genes follow Mendel's law of independent assortment.
+- The two genes are on different autosomes.
+- The two genes are on the same chromosome
+:::
+
+::: {.mcq-solution}
+Linked genes are located on the same chromosome and tend to be inherited together, particularly when they are close to each other.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="D"}
+### 2. Recombination
+
+The proportion of progeny that have undergone crossing
+over and have combinations of alleles that are different
+from those of the parents is called the
+
+::: {.mcq-options}
+- Crossover product.
+- Linkage map.
+- Nonrecombinant frequency.
+- Recombinant frequency
+:::
+
+::: {.mcq-solution}
+Recombinant frequency is the frequency, or proportion, of progeny that have undergone crossing over (recombination)
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 3. Meiotic recombination
+
+During meiosis, _____ may either cross over by
+chance, producing recombinants, or not cross over at
+all, resulting in no recombinants being produced
+
+::: {.mcq-options}
+- Nonsister chromatids
+- Sister chromatids
+- Polygenes
+- Loci
+:::
+
+::: {.mcq-solution}
+Crossing over occurs between nonsister chromatids of homologous chromosomes during prophase I of meiosis, producing new combinations of alleles.
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 4. Three-point testcrosses
+
+Three-point (and higher) testcrosses enable geneticists to
+evaluate _____ between three (or more) genes and to
+determine _____ in one cross.
+
+::: {.mcq-options}
+- Linkage; trans confirmation
+- Mutations; gene order
+- Mutations; trans confirmation
+- Linkage; gene order.
+:::
+
+::: {.mcq-solution}
+Three-point testcrosses allow geneticists to measure recombination frequencies, evaluate genetic linkage and determine gene order by analysing single and double crossovers.
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 5. Recombinant gametes
+
+The recombinant genotypes from a testcross of a
+dihybrid in cis conformation (i.e., AB/ab) would be
+_____, represented as gametic classes
+
+::: {.mcq-options}
+- Only A × B
+- A × B and a × b
+- A × B and A × b
+- a × B and A × b
+:::
+
+::: {.mcq-solution}
+In cis conformation (AB/ab), the parental gametes are AB and ab. Crossing over between the two loci produces the recombinant gametes Ab and aB.
+:::
+::::
+
+:::::

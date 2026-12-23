@@ -1,0 +1,156 @@
+---
+title: "TE7 – Gene interaction"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="B"}
+### 1. Genetic variation
+
+A researcher is studying a gene of interest, H, in
+rabbits. She has characterized the wild-type allele for
+H, as well as all of its known mutant alleles. The
+researcher has identified the ____________ for H.
+
+::: {.mcq-options}
+- Heterokaryons
+- Allelic series
+- Penetrance
+- Pleiotropics
+- None of these
+:::
+
+::: {.mcq-solution}
+An allelic series is a collection of different alleles of the same gene, including the wild-type allele and its mutant variants.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 2. Haplosufficience
+
+If a gene is haplosufficient, the behavior of a null allele
+in a heterozygote (carrying a wild-type allele and a null
+allele) would be predicted to be
+
+::: {.mcq-options}
+- Recessive.
+- Fully dominant.
+- Incompletely dominant.
+- Codominant.
+- Completely dominant
+:::
+
+::: {.mcq-solution}
+In a haplosufficient gene, one functional wild-type allele produces enough functional protein for a normal phenotype. The null allele is therefore recessive.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 3. Lethal alleles
+
+A lethal allele with 100% lethality for a gene interferes
+with laying down the basic body plan of organs in the
+embryonic stage of an organism. This is an example of:
+
+::: {.mcq-options}
+- Gene interaction in a developmental pathway.
+- A mutant allele acting as a suppressor.
+- A demonstration of variable expressivity.
+- An allele lacking full penetrance.
+- None of these
+:::
+
+::: {.mcq-solution}
+The mutation disrupts an essential developmental pathway in which genes interact to establish the embryonic body plan, resulting in lethality.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 4. Variable expressivity
+
+Which of these examples best represents variable expressivity
+
+::: {.mcq-options}
+- In a population of mice all having the genotype G/g, half of the mice have gray coats and half have white coats.
+- In a population of mice all having the genotype G/g, mice demonstrate coats ranging in color from light gray to very dark gray (almost black).
+- In a population of mice all having the genotype G/g, all mice demonstrate coats of only one color (gray).
+- In a population of mice all having the genotype G/g, all mice completely lack any pigmentation in their coats (i.e., have white coats).
+- None of the answer options demonstrate variable expressivit
+:::
+
+::: {.mcq-solution}
+Variable expressivity occurs when individuals with the same genotype express a phenotype to different degrees, as illustrated by the different shades of gray in the mice.
+:::
+::::
+
+:::: {.mcq-question data-correct="E"}
+### 5. Conditional mutations
+
+A temperature-sensitive allele
+
+::: {.mcq-options}
+- Is very difficult to maintain in a stock of model organisms, regardless of the temperature at which these organisms are housed.
+- Is expressed at both the permissive and restrictive temperatures.
+- Never encodes a protein (and would be synonymous with a null allele).
+- Is only available for diploid organisms and has not been demonstrated in haploid organisms.
+- Is expressed at the permissive temperature but not at the restrictive temperature
+:::
+
+::: {.mcq-solution}
+A temperature-sensitive allele produces a functional protein at the permissive temperature but a non-functional protein at the restrictive temperature.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="C"}
+### 6. Meiotic segregation
+
+A diploid yeast cell is heterozygous for a wild-type
+allele and a recessive lethal allele. Upon meiosis,
+which of these is the expected result for the haploid
+meiotic progeny?
+
+::: {.mcq-options}
+- Four viable progeny
+- Four viable progeny, but two must be temperature- sensitive
+- Two viable, two dead progeny
+- All dead progeny
+- Yeast can’t undergo meiosis
+:::
+
+::: {.mcq-solution}
+During meiosis, the two alleles segregate equally. Two haploid progeny inherit the wild-type allele and survive, while the other two inherit the lethal allele and die because no functional wild-type allele is present.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="B"}
+### 7. Gene interaction
+
+A researcher has crossed two dihybrid plants with purple-colored
+flowers with the genotype a+/a ; z+/z. The mutant a/a gives white
+flowers, while the mutant zz gives pink flowers. The progeny of this
+cross has the phenotypic ratio of 9 purple: 3 pink: 4 white. What type of
+gene interaction do these results suggest
+
+::: {.mcq-options}
+- Dominant epistasis
+- Recessive epistasis
+- Suppression
+- The two genes do not interact in any way.
+- The two genes act in the same pathway
+:::
+
+::: {.mcq-solution}
+The 9:3:4 phenotypic ratio is characteristic of recessive epistasis. The homozygous recessive genotype a/a masks the effect of the z locus, resulting in white flowers regardless of the genotype at the z locus.
+:::
+::::
+
+:::::

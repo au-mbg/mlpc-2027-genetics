@@ -1,0 +1,54 @@
+---
+title: "TE14 – Evolution of genes and genomes 2"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct=""}
+### 1. Mutations and adaptation
+When an organism is able to better survive in an environment due
+to a new mutation, we can conclude that:
+
+::: {.mcq-options}
+- The environment caused or “directed” that mutation.
+- The mutation occurred randomly and was not caused by the environment.
+- This could not happen, as mutations are always deleterious
+(and would not improve survivorship).
+- The mutation must have occurred in introns within DNA.
+- This mutation must be the final mutation in an adaptive walk, as a single mutation (by itself) can never improve survivorship.
+:::
+
+::: {.mcq-solution}
+Mutations arise randomly with respect to the fitness needs of an organism. Natural selection subsequently favours mutations that improve survival or reproductive success in a given environment.
+:::
+::::
+
+:::: {.mcq-question data-correct=""}
+### 2. Neutral theory of molecular evolution
+According to the neutral theory of evolution
+
+::: {.mcq-options}
+- Most fixed mutations in the DNA sequence of a protein-coding
+gene do not change the function of the protein.
+- All protein-coding genes have the same rate of neutral
+substitution.
+- The rate of nonsynonymous nucleotide substitutions for a given
+gene will equal the rate of synonymous substitutions.
+- Only mutations in introns are subject to selection; nucleotide
+substitutions that occur in exons are neutral and are not subject
+to selection.
+- None of these
+:::
+
+::: {.mcq-solution}
+The neutral theory proposes that most evolutionary changes at the molecular level result from the fixation of selectively neutral mutations through genetic drift rather than natural selection.
+:::
+::::
+
+:::::

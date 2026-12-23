@@ -1,0 +1,7 @@
+---
+title: "Multiple-choice practice"
+---
+
+[TE11 – Population genetics and evolution](quizzes/TE11.qmd)
+
+Practise the exam format and save the questions and explanations as a PDF.

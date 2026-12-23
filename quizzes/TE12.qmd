@@ -1,0 +1,591 @@
+---
+title: "TE12 – Human genetics and genomics: Single-gene inheritance in humans"
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="A"}
+### 1. Pedigree analysis and inheritance probability
+Refer to the following pedigree to answer the following questions. The pedigree illustrated here shows
+individual II-2 affected with a disease that is inherited in an autosomal recessive pattern (with full
+penetrance). Let A represent the dominant allele and let a represent the recessive allele.
+
+What is the probability that if parents I-1 and I-2 had another (fourth) child, he or she would
+not have the disease?
+
+![](<images/Skærmbillede 2026-12-22 kl. 10.27.16.png>)
+
+::: {.mcq-options}
+- 3/4
+- 2/3
+- 1/2
+- 1/3
+- 1/4
+:::
+
+::: {.mcq-solution}
+Since both parents are unaffected but have an affected child ($aa$), they must both be heterozygous carriers ($Aa$).
+
+The expected genotypes are illustrated in the Punnett square:
+
+|       | **A** | **a** |
+|:-----:|:-----:|:-----:|
+| **A** | AA    | Aa    |
+| **a** | Aa    | aa    |
+
+Three out of four possible genotype combinations result in an unaffected child ($AA$ or $Aa$).
+
+$$
+P(\text{unaffected}) = \frac{3}{4} = 75\%
+$$
+
+The probability is independent of the phenotypes of their previous children.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 2. Probability of being heterozygous
+What is the probability that II-3 is heterozygous for the dominant and recessive alleles (Aa)?
+
+::: {.mcq-options}
+- 3/4
+- 2/3
+- 1/2
+- 1/3
+- 1/4
+:::
+
+::: {.mcq-solution}
+Both parents are heterozygous carriers ($Aa$).
+
+|       | **A** | **a** |
+|:-----:|:-----:|:-----:|
+| **A** | AA    | Aa    |
+| **a** | Aa    | aa    |
+
+Since individual II-3 is unaffected and the disease has full penetrance, the genotype $aa$ can be excluded.
+
+Of the three remaining equally likely genotype combinations, two are heterozygous ($Aa$) and one is homozygous dominant ($AA$).
+
+$$
+P(Aa \mid \text{unaffected}) = \frac{2}{3} \approx 66.7\%
+$$
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 3. X-linked recessive disease
+
+Choose one characteristic of an X-linked recessive disease.
+
+::: {.mcq-options}
+- All women express the disease.
+- Fifty percent of men express the disease.
+- Expression of the disease is mostly in males.
+- The disease skips a generation for me
+:::
+
+::: {.mcq-solution}
+Females are rarely affected by X-linked recessive diseases because they typically need to inherit a disease-causing allele from both parents ($X^aX^a$).
+
+Since males have only one X chromosome, the proportion of affected males corresponds to the frequency of the recessive allele ($X^a$), assuming full penetrance.
+
+X-linked recessive diseases can skip generations through unaffected female carriers ($X^AX^a$).
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 4. Inheritance patterns in families
+
+Consider a non-debilitating hereditary condition in humans. If two affected parents produce an unaffected daughter, then the allele responsible for the condition must 
+
+::: {.mcq-options}
+- Autosomal dominant.
+- Autosomal recessive.
+- X-linked dominant.
+- X-linked recessive.
+- Either autosomal or X-linked recessive
+:::
+
+::: {.mcq-solution}
+In recessive inheritance (autosomal or X-linked) affected parents will usually not have unaffected daugthers
+
+In X-linked dominant inheritance all daugthers of affected fathers (($X^AY$)) will be affected.
+
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 5. Mitochondrial inheritance in identical twins
+
+A mother who is heteroplasmic (i.e., whose cells demonstrate different proportions of mutant and normal mitochondria) demonstrates a mitochondrial disease phenotype.
+
+This woman has identical (monozygotic) twins.
+
+Which of these results would you expect regarding her children? (Assume that heteroplasmy is associated with mtDNA disease, and that this phenotype is solely determined by a mutation in a single mitochondrial gene.)
+
+::: {.mcq-options}
+- Both twins are certain to express (present) the disease phenotype to identical degree
+- Both twins are certain to express (present) the disease phenotype, but to varying degrees.
+- The twin phenotypes with respect to this mitochondrial disease will depend, in part, on the
+genotype of the father.
+- The disease phenotype may manifest in one twin yet not in the other, or the disease may
+manifest in both twins to different degrees.
+- None of these
+:::
+
+::: {.mcq-solution}
+Although MZ twins inherit mtDNA from the same egg, the distribution of mutated mtDNA (heteroplasmy) can vary significantly between them due to post-zygotic bottlenecks, leading to different levels of disease severity or discordance (one healthy and the other diseased).
+
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 6. Applications of pedigree analysis
+
+If a medical disorder runs in the family, a pedigree analysis can be undertaken to predict:
+
+::: {.mcq-options}
+- What other disorders are likely to occur in that family.
+- The probability that a certain disorder will affect the offspring of a couple in that family.
+- How many more propositi will occur in the family.
+- The product rule.
+:::
+
+::: {.mcq-solution}
+Individuals in previous generations can be used to determine the nature of the medical disorder (dominant versus recessive, autosomal versus sex-linked), and then the probability can be calculated.
+
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 7.Polymorphism
+
+Polymorphisms are two or more common phenotypes in a population. Which of these are examples of human polymorphisms
+
+::: {.mcq-options}
+- Huntington disease versus pseudoachondroplasia
+- Normal vision versus red-green color blindness
+- Blue versus brown eye color
+- Polydactyly versus 10 fingers and toe.
+:::
+
+::: {.mcq-solution}
+Eye color is an example of human polymorphism
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 8. Pedigrees
+
+A family tree or pedigree can be used to show the inheritance of mutant genes. Which of these is true regarding a pedigree?
+
+::: {.mcq-options}
+- Squares are females and circles are male
+- Vertical lines connect a mating pair.
+- Horizontal lines connect a mating pair to their offspring.
+- Filled squares or circles indicate an affected individuals
+:::
+
+::: {.mcq-solution}
+Filled squares/circles indicate an affected individuals, while empty squares/circles are unaffected individuals
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 9. Recessive disorders
+
+A disorder can be identified as autosomal recessive when:
+
+::: {.mcq-options}
+- The parents of the affected person are also affected.
+- The parents of the affected person are unaffected and only males are affected.
+- Only females are affected.
+- Both males and females are affected and the parents of an affected person are unaffecte
+:::
+
+::: {.mcq-solution}
+Because the disorder is autosomal, both males and females will be affected. Heterozygous parents will be unaffected
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 10. Pedigree symbols
+
+Two squares or circles attached at the top and laterally (to form a triangle) indicate
+
+::: {.mcq-options}
+- Dizygotic (nonidentical) twins.
+- Monozygotic (identical) twins.
+- A consanguineous marriage.
+- Mating
+:::
+
+::: {.mcq-solution}
+Monozygotic twins are connected both at the top and laterally
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 11. Human pedigrees
+
+Which of these statements regarding human pedigrees is TRUE
+
+::: {.mcq-options}
+- Human pedigrees include only the living members of a family; deceased individuals are never represented in human pedigrees.
+- The progeny of two individuals in a human pedigree will always demonstrate Mendelian ratios; that is, there will be enough progeny to observe these ratios.
+- In a human pedigree, if an affected individual is the offspring of two phenotypically normal parents, a novel mutation must have occurred in this individual; that is, no mutant alleles were inherited from the mother or father.
+- Human pedigrees can be constructed for autosomal dominant or autosomal recessive disorders as well as others
+:::
+
+::: {.mcq-solution}
+Human pedigrees can also be constructed for sex-linked disorders.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 12. Autosomal recessive disorders
+
+Phenotypically normal parents produce an offspring with an autosomal recessive disorder.
+
+What are the genotypes of the parents with respect to the allele (a) for the disorder?
+
+::: {.mcq-options}
+- Mother: A/A; father: A/A
+- Mother: A/A; father: A/a
+- Mother: A/a; father: A/a
+- Mother: a/a; father: a/a
+:::
+
+::: {.mcq-solution}
+The offspring of two heterozygous parents will be a ratio of 1:2:1. One homozygous for the normal gene, two "carriers" (heterozygous but unaffected), and one homozygous for the recessive gene (affected).
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 13. Disorders mosly affecting males 
+
+A gene for a disorder that mostly affects males but is not transmitted from father to son is most likely on:
+
+::: {.mcq-options}
+- Either the X or Y chromosome.
+- An autosome.
+- The X chromosome.
+- The Y chromosome
+:::
+
+::: {.mcq-solution}
+Fathers pass their X chromosome on to daugthers and their Y chromosomes on to sons.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 14. Cytoplasmic inheritance
+Most _____ inherited from the female because the _____ contributes the bulk of the
+cytoplasm, whereas the _____ contributes essentially none.
+
+::: {.mcq-options}
+- Nuclear DNA is; sperm; egg
+- Organelles are; egg; sperm
+- Nuclear DNA is; egg; sperm
+- Organelles are; sperm; eg
+:::
+
+::: {.mcq-solution}
+The female contributes the organelles, cytoplasm, and half of the nuclear DNA, while the male contributes just half of the nuclear DNA.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="C"}
+### 15. Cytoplasmic inheritance patterns
+The pattern in which rare disorders are transmitted only through _____ strongly suggests cytoplasmic inheritance and points to a mutation in _____ as the reason for the phenotype.
+
+::: {.mcq-options}
+- Males; nuclear DNA
+- Females; nuclear DNA
+- Females; mtDNA
+- Males; mtDNA
+:::
+
+::: {.mcq-solution}
+The female contributes the cytoplasm and most of the mtDNA
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 16. Inheritance of poky
+In the fungus Neurospora, a mutant has a slow-growth phenotype, called poky. If you cross the poky female with a wild-type male, all progeny are poky, but if you cross the wild-type female with the poky male, all progeny are wild type. Diagnose the inheritance pattern in these crosses.
+
+::: {.mcq-options}
+- It is an autosomal recessive inheritance.
+- It is an organelle inheritance.
+- It is an autosomal dominant inheritance.
+- It is a sex-linked inheritance
+:::
+
+::: {.mcq-solution}
+In fungal mutants such as the *poky* mutant of *Neurospora*, the original mutation in one mtDNA molecule must have accumulated and undergone cytoplasmic segregation to produce the strain expressing the poky symptoms.
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 17. Earwax types
+Earwax type is a Mendelian human trait. Specifically, wet earwax (W) is a dominant allele, and dry earwax (w) is a recessive allele. Given parents with Ww and ww genotypes, what is the probability that their child will have a wet earwax phenotype?
+
+::: {.mcq-options}
+- 1
+- 3/4
+- 2/3
+- 1/2
+- 1/3
+- 1/4
+- 0
+:::
+
+::: {.mcq-solution}
+
+Crossing a heterozygous parent ($Ww$) with a homozygous recessive parent ($ww$) gives the following Punnett square:
+
+|       | **W** | **w** |
+|:-----:|:-----:|:-----:|
+| **w** | Ww    | ww    |
+| **w** | Ww    | ww    |
+
+Since wet earwax ($W$) is dominant, offspring with the genotype $Ww$ will have wet earwax, whereas offspring with the genotype $ww$ will have dry earwax.
+
+$$
+P(\text{wet earwax}) = \frac{2}{4} = \frac{1}{2} = 50\%
+$$
+
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 18. Cytoplasmic segregation
+Which statement is FALSE regarding the cytoplasmic segregation process
+
+::: {.mcq-options}
+- Alleles on organelle chromosomes in asexual cells cannot show cytoplasmic segregation.
+- In chloroplasts, it is a common mechanism for producing variegated plants.
+- Cytoplasmic segregation is not a mitotic process.
+- In cytohets, a type of cytoplasmic segregation can be detecte
+:::
+
+::: {.mcq-solution}
+Alleles on organelle chromosomes in asexual cells can also show cytoplasmic segregation.
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 19. SRY gene
+A scientist is very interested in the SRY gene in humans, which is involved in male sex determination and which is never found on X chromosomes (i.e., this gene occurs in the “differential” region of the Y chromosome). SRY is an example of a _______________ gene
+
+::: {.mcq-options}
+- Heterozygous
+- Homozygous
+- Hemizygous
+- Leaky
+- Null
+:::
+
+::: {.mcq-solution}
+The differential region of the Y chromosomes has no homologous counterpart on the X chromosome thus this DNA is only present in one copy in a male cell
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 20. Albinism 
+In humans, oculocutaneous (OCA) albinism is a collection of autosomal recessive conditions characterized by an absence of the pigment melanin in skin, hair, and eyes. That is, pigmentation (𝐴𝐴) is dominant over albino characteristics (𝑎𝑎). For this question, assume the phenotype is determined by a single gene with two alleles.
+
+If both biological parents have melanin pigmentation, what are all of the possible genotypes that may be observed in their offspring?
+
+::: {.mcq-options}
+- AA, Aa, or aa
+- Aa only
+- AA or Aa onl
+- aa only
+:::
+
+::: {.mcq-solution}
+Parents with melanin pigmentation can both be carriers, Aa and offspring can this be either AA, Aa or aa
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 21. A rare genetic condition
+In the pedigree is a family with a rare genetic condtion.
+
+![](<images/Skærmbillede 2026-12-22 kl. 11.19.31.png>)
+
+Use the pedigree to determine the mode of inheritance of the condition.
+
+::: {.mcq-options}
+- Autosomal dominant
+- Autosomal recessive
+- Sex-linked dominant
+- Sex-linked recessive
+:::
+
+::: {.mcq-solution}
+Recessive because healthy parents have affected offspring and autosomal because an unexpected male (9) passes the allele to his son (14) ruling out sex-linked
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 22. An unknown disease
+A researcher is studying a pedigree of a family afflicted by an unknown disease. He notices that every generation depicted in the pedigree demonstrates at least one afflicted individual.
+Furthermore, both males and females in the pedigree can demonstrate this disease, and both sexes can pass this disease to progeny (either daughters or sons). The researcher is most likely studying a(n)
+
+::: {.mcq-options}
+- Autosomal recessive disorder.
+- Autosomal dominant disorder.
+- X-linked recessive disorder.
+- Y-linked recessive disorder
+- X-linked dominant disorder.
+:::
+
+::: {.mcq-solution}
+Autosomal alleles are passed from both males and females to both sons ans daughters. In dominant disorders all affected individuals will have an affected parent resulting in affected individuals in every generation.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 23. A rare genetic condition
+A pedigree of a family with a rare genetic condition is shown
+
+![](<images/Skærmbillede 2026-12-22 kl. 11.25.42.png>)
+Use the pedigree to determine the mode of inheritance of the conditio
+
+::: {.mcq-options}
+- Autosomal dominant
+- Autosomal recessive
+- Sex-linked dominant
+- Sex-linked recessiv
+:::
+
+::: {.mcq-solution}
+The answer is dominant as affected individuals occur in several generations and both males and females are affected. Male-to-male transmission rules out sex-linked inheritance.
+:::
+::::
+
+
+:::: {.mcq-question data-correct="D"}
+### 24. Red-green color blindness
+A young man’s family is afflicted by red-green color blindness. He decides to draw a pedigree of his family detailing the inheritance of this condition, and notices that—in his family—only he and his grandfather demonstrate red-green color blindness. Furthermore,
+none of his aunts or uncles have this condition, and his brother can distinguish between red and green. Red-green color blindness is most likely
+
+::: {.mcq-options}
+- X-linked dominant.
+- Autosomal dominant.
+- Autosomal recessive
+- X-linked recessive.
+- None of these
+:::
+
+::: {.mcq-solution}
+Only males affected and skipping of a generation is characteristic of X-linked recessive inheritance
+:::
+::::
+
+:::: {.mcq-question data-correct="D"}
+### 25. A single mutation
+A human disease appears to be associated with dysfunctional mitochondria, but actually results from a mutation at a single locus in nuclear DNA. This mutation will demonstrate:
+
+::: {.mcq-options}
+- Maternal pattern of inheritance, because mitochondria are passed from female parents to progeny.
+- Paternal pattern of inheritance, because mitochondria are passed from male parents to progeny.
+- Non-Mendelian inheritance pattern, because the number of mitochondria varies from cell to cell (and it is impossible to predict how many mitochondria will be passed from parents to
+offspring).
+- Mendelian inheritance pattern, as the mutation is located on an autosome.
+- None of these
+:::
+
+::: {.mcq-solution}
+Proper function of mitochondria results not only from intact mtDNA but also relies on multiple nuclear-encoded proteins imported from the cytosol. A mutation affecting one of these proteins will show mendelian inheritance and can be located at either the autosomes or sex chromosomes.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 26. Pedigree analysis
+Define a pedigree analysis:
+
+::: {.mcq-options}
+- A historical review of a particular phenotype within a family
+- A prediction of possible diseases within a family
+- A genetic screening for a particular disease
+- Analysis of an individual's predisposition for certain diseas
+:::
+
+::: {.mcq-solution}
+a pedigree analysis is a historical review of a particular phenotype within a family
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 27. A study of a mution 1
+Suppose a novel condition has been studied in several families and is known to be caused by a mutation in one gene. The given table shows families where the condition is present. The four rightmost columns record the number of offspring in each family.
+
+| Family | Biological father | Biological mother | Male without condition | Female without condition | Male with condition | Female with condition |
+|:------:|-------------------|-------------------|:----------------------:|:------------------------:|:-------------------:|:---------------------:|
+| 1 | Has condition | Does not have condition | 4 | 0 | 0 | 1 |
+| 2 | Has condition | Does not have condition | 0 | 0 | 0 | 2 |
+| 3 | Does not have condition | Has condition | 3 | 1 | 3 | 1 |
+| 4 | Has condition | Does not have condition | 3 | 0 | 0 | 2 |
+| 5 | Does not have condition | Has condition | 0 | 2 | 1 | 1 |
+| 6 | Does not have condition | Has condition | 1 | 2 | 1 | 2 |
+
+
+Select the most likely mode of inheritance of the condition.
+
+::: {.mcq-options}
+- Autosomal dominant
+- X-linked dominant
+- Autosomal recessive
+- X-linked recessive
+:::
+
+::: {.mcq-solution}
+Not recessive as all affected individuals have an affected parent. Not autosomal dominant as all daughters of affected fathers has the condition. no one of the sons.
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 28. A study of a mution 2
+
+Select the description that best matches the female parent in family
+
+::: {.mcq-options}
+- Has no alleles that cause the condition
+- Has one allele that causes the condition
+- Has two alleles that cause the condition
+:::
+
+::: {.mcq-solution}
+The affected female parent has both affected and unaffected sons, thus she is heterozygous for the disease allele.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 29. A study of a mution 3
+
+Select the description that best matches the male parent in family
+
+::: {.mcq-options}
+- Has no alleles that cause the condition
+- Has one allele that causes the condition
+- Has two alleles that cause the condition
+:::
+
+::: {.mcq-solution}
+The father is unaffected and since he is hemizygous he has a normal allele.
+:::
+::::
+
+:::::

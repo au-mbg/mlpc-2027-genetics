@@ -1,0 +1,144 @@
+---
+title: "TE3 - Independent assortment of genes 1."
+format:
+  html:
+    html-math-method: mathml
+    number-sections: false
+    css: quiz.css
+    include-after-body: quiz-script.html
+---
+
+Choose one answer per question. Check your answers individually or submit the entire quiz. You can save the questions and solutions as a PDF for offline exam preparation.
+
+::::: {.mcq-quiz}
+:::: {.mcq-question data-correct="B"}
+### 1. Testcross as a tool
+
+The testcross is a useful tool for _____, where the phenotypes
+and genotypes of gametes cannot be observed directl
+
+::: {.mcq-options}
+- Chromatids
+- Diploids
+- Genes
+- Haploids
+:::
+
+::: {.mcq-solution}
+The testcross is a useful tool for diploids, where the phenotypes
+and genotypes of gametes cannot be observed directly
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 2.Phenotypic ratios in dihybrid crosses
+
+In a dihybrid cross between two heterozygous individuals,
+assuming a complete dominance inheritance pattern, how
+many different phenotypes will be expected among F2
+progeny?
+
+::: {.mcq-options}
+- 4
+- 16
+- 8
+- 2
+:::
+
+::: {.mcq-solution}
+With complete dominance and independent assortment, a dihybrid cross ($AaBb \times AaBb$) produces four distinct phenotypes in a 9:3:3:1 ratio.
+:::
+::::
+
+:::: {.mcq-question data-correct="A"}
+### 3. Punnet squares
+
+For a trihybrid cross, there are _____ different gamete
+types and the Punnett square has _____
+compartments.
+
+::: {.mcq-options}
+- 2^3; 64
+- 2^2; 64
+- 2^3; 16
+- 2^2; 16
+:::
+
+::: {.mcq-solution}
+For a trihybrid cross, there are 2^3 different gamete
+types and the Punnett square has 64 compartments
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 4. Independent assortment
+Using independent assortment, what percent of offspring
+will be a;b+ if the parents are a;b+ and a+;b
+
+::: {.mcq-options}
+- 50%
+- 25%
+- 100%
+- 0%
+:::
+
+::: {.mcq-solution}
+25% of offspring
+will be a;b+ if the parents are a;b+ and a+;b
+:::
+::::
+
+:::: {.mcq-question data-correct="B"}
+### 5. Chi square test
+The chi-square test is used to test the hypothesis–it is
+by chance and chance alone that the observed ratios
+fit the expected ratios from monohybrid and dihybrid
+crosses. When we apply this test, we should keep
+these notes in mind, except that
+
+::: {.mcq-options}
+- the probability (p) value from the test is the
+probability of observing a deviation from the
+expected results at least as large on the basis of
+chance if the hypothesis is correct.
+- the probability value p > 0.05 means the
+hypothesis is true; whereas the probability value p
+< 0.05 means the hypothesis is not true.
+- the probability value p > 0.05 means that the
+results are compatible with that hypothesis.
+- the probability value p < 0.05 means that the
+hypothesis has to be rejected
+:::
+
+::: {.mcq-solution}
+Just because the probability value p > 0.05 does not mean that the hypothesis is true
+:::
+::::
+
+:::: {.mcq-question data-correct="C"}
+### 6. Probability of multilocus genotypes
+Assuming complete dominance, what fraction of the
+offspring of a cross between RrYyss and rrYyss plants
+will be homozygous recessive at all loci
+
+::: {.mcq-options}
+- 1/4
+- 1/2
+- 1/8
+- 5/8
+:::
+
+::: {.mcq-solution}
+Assuming independent assortment, the probability of obtaining $rryyss$ is calculated using the product rule:
+
+$$
+P(rryyss) = \frac{1}{2} \cdot \frac{1}{4} \cdot 1 = \frac{1}{8}
+$$
+:::
+::::
+
+:::::
+
+
+
+
